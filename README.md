@@ -1,45 +1,45 @@
 # Chess
 
-A **3D chess game prototype** developed with **Unity and C#**, focused on implementing an interactive chessboard, 3D chess pieces, piece selection and movement, and visual feedback for player interaction.
+Protótipo de jogo de xadrez em **3D**, desenvolvido com **Unity e C#**, com foco em um tabuleiro interativo, peças tridimensionais, seleção e movimentação das peças e feedback visual das interações.
 
 <!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/chess-gameplay.gif mostrando seleção de peças, indicação de casas e movimentação no tabuleiro 3D. -->
 <!-- MÍDIA: inserir captura do tabuleiro completo em docs/media/chess-board.png. -->
 
-## Overview
+## Visão geral
 
-Chess is a Unity project that experiments with representing a traditional chessboard as an interactive 3D environment. The scene contains separate white and black piece collections, a 3D board, interaction effects, and gameplay scripts responsible for managing the board and pieces.
+Chess é um projeto Unity que experimenta a representação de um tabuleiro tradicional como um ambiente 3D interativo. A cena contém conjuntos separados de peças brancas e pretas, um tabuleiro tridimensional, efeitos de interação e scripts responsáveis pelo gerenciamento do tabuleiro e das peças.
 
-The main scene is configured with references to the chessboard and **16 white and 16 black pieces**, indicating that the project models a complete initial set of chess pieces in the scene. fileciteturn50file0
+A cena principal possui referências ao tabuleiro e a **16 peças brancas e 16 peças pretas**, representando a configuração inicial completa das peças de uma partida. fileciteturn50file0
 
-## Gameplay and Interaction
+## Jogabilidade e interação
 
-The project is structured around an interactive board controller. The main scene contains references for mouse interaction, piece capture, movement effects, the board, both sets of pieces, and a move counter. fileciteturn49file0
+O projeto é organizado em torno de um controlador de tabuleiro interativo. A cena principal contém referências para interação com o mouse, captura de peças, efeitos de movimentação, tabuleiro, os dois conjuntos de peças e um contador de jogadas. fileciteturn49file0
 
-The scene also contains dedicated 3D models for the chess pieces and board. The repository includes FBX assets for the **bishop, knight, pawn, king, queen, rook, and board**, together with materials for the pieces and visual effects. fileciteturn27file0
+A cena também contém modelos 3D específicos para as peças e o tabuleiro. O repositório inclui recursos FBX para **bispo, cavalo, peão, rei, rainha, torre e tabuleiro**, além de materiais para as peças e efeitos visuais. fileciteturn27file0
 
-This organization separates the visual representation of the chess set from the gameplay logic, allowing the Unity scene and C# scripts to control the interactive behavior of the pieces.
+Essa organização separa a representação visual do conjunto de xadrez da lógica de jogabilidade, permitindo que a cena Unity e os scripts C# controlem o comportamento interativo das peças.
 
-## Visual Presentation
+## Apresentação visual
 
-The project uses custom 3D assets rather than relying exclusively on Unity primitives. The chess pieces and board are stored as FBX assets, while dedicated materials are used for the different piece variants and interaction effects. fileciteturn27file0
+O projeto utiliza recursos 3D próprios em vez de depender exclusivamente das formas primitivas do Unity. As peças e o tabuleiro estão armazenados como arquivos FBX, enquanto materiais específicos definem as variações das peças e os efeitos de interação. fileciteturn27file0
 
-The scene is configured with baked lighting support and Unity's standard scene lighting systems, providing the foundation for presenting the chessboard as a 3D environment. fileciteturn49file0
+A cena está configurada com suporte a iluminação pré-calculada e aos sistemas padrão de iluminação do Unity, formando a base visual do tabuleiro como ambiente 3D. fileciteturn49file0
 
-## Technologies
+## Tecnologias
 
-- **Unity 2020.3.17f1** — game engine and scene management
-- **C#** — gameplay and interaction programming
-- **Unity Physics** — interaction and object behavior
-- **Unity UI (uGUI)** — available project UI framework
-- **TextMeshPro** — available text rendering system
-- **Timeline** — available Unity timeline system
-- **Universal Render Pipeline (URP)** — configured render pipeline
-- **FBX 3D assets** — chess pieces and board
-- **Unity Materials** — visual appearance and interaction effects
+- **Unity 2020.3.17f1** — engine e gerenciamento de cenas
+- **C#** — programação da jogabilidade e das interações
+- **Unity Physics** — interação e comportamento dos objetos
+- **Unity UI (uGUI)** — estrutura de interface disponível no projeto
+- **TextMeshPro** — sistema de renderização de texto disponível
+- **Timeline** — sistema de linha do tempo do Unity
+- **Universal Render Pipeline (URP)** — pipeline de renderização configurado
+- **Recursos 3D em FBX** — peças e tabuleiro
+- **Materiais do Unity** — aparência visual e efeitos de interação
 
-The project explicitly uses Unity **2020.3.17f1**. fileciteturn48file0 Its package configuration includes URP 10.6.0, TextMeshPro 3.0.6, Timeline 1.5.6, Unity Test Framework 1.1.27, and uGUI 1.0.0. fileciteturn47file0
+O projeto utiliza Unity **2020.3.17f1**. Sua configuração de pacotes inclui URP 10.6.0, TextMeshPro 3.0.6, Timeline 1.5.6, Unity Test Framework 1.1.27 e uGUI 1.0.0.
 
-## Project Structure
+## Estrutura do projeto
 
 ```text
 Chess/
@@ -54,9 +54,9 @@ Chess/
 └── README.md
 ```
 
-## Development Focus
+## Conceitos de desenvolvimento
 
-The project demonstrates practical Unity development concepts including:
+O projeto demonstra conceitos práticos de desenvolvimento com Unity, incluindo:
 
 - 3D scene composition
 - Object references through Unity components
@@ -68,12 +68,12 @@ The project demonstrates practical Unity development concepts including:
 - Materials and visual effects
 - C# scripting for gameplay logic
 
-## Running the project
+## Como executar o projeto
 
-- Install **Unity 2020.3.17f1**.
-- Clone the repository and open the project root in Unity Hub.
-- Open the configured scene from the Unity Editor and run it in Play Mode.
+- Instale o **Unity 2020.3.17f1**.
+- Clone o repositório e abra a pasta principal do projeto no Unity Hub.
+- Abra a cena configurada no Unity Editor e execute em Play Mode.
 
-## Status and known limitations
+## Situação atual e limitações conhecidas
 
-Personal game-development prototype. The repository documents an experimental implementation of a 3D chess experience and does not implement every rule required for a complete chess game. In the current code, the checkmate handler (`SetMate`) is still empty; therefore, this project should be presented as a chess mechanics prototype, not as a complete rules-compliant chess application.
+Protótipo pessoal de desenvolvimento de jogos. O repositório documenta uma implementação experimental de xadrez em 3D e não contempla todas as regras necessárias para um jogo completo. No código atual, o método de tratamento de xeque-mate (`SetMate`) ainda está vazio. Portanto, o projeto deve ser apresentado como um protótipo de mecânicas de xadrez, não como uma aplicação completa e compatível com todas as regras.
