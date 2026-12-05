@@ -58,15 +58,15 @@ Chess/
 
 O projeto demonstra conceitos práticos de desenvolvimento com Unity, incluindo:
 
-- 3D scene composition
-- Object references through Unity components
-- Interactive game objects
-- Chess piece organization
-- Mouse-based interaction
-- Movement and capture feedback
-- 3D asset integration
-- Materials and visual effects
-- C# scripting for gameplay logic
+- Composição de cenas 3D
+- Referências a objetos por meio de componentes do Unity
+- Objetos interativos do jogo
+- Organização das peças de xadrez
+- Interação por meio do mouse
+- Feedback de movimentação e captura
+- Integração de recursos 3D
+- Materiais e efeitos visuais
+- Scripts em C# para a lógica de jogabilidade
 
 ## Como executar o projeto
 
