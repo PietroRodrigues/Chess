@@ -2,6 +2,9 @@
 
 A **3D chess game prototype** developed with **Unity and C#**, focused on implementing an interactive chessboard, 3D chess pieces, piece selection and movement, and visual feedback for player interaction.
 
+<!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/chess-gameplay.gif mostrando seleção de peças, indicação de casas e movimentação no tabuleiro 3D. -->
+<!-- MÍDIA: inserir captura do tabuleiro completo em docs/media/chess-board.png. -->
+
 ## Overview
 
 Chess is a Unity project that experiments with representing a traditional chessboard as an interactive 3D environment. The scene contains separate white and black piece collections, a 3D board, interaction effects, and gameplay scripts responsible for managing the board and pieces.
@@ -65,6 +68,12 @@ The project demonstrates practical Unity development concepts including:
 - Materials and visual effects
 - C# scripting for gameplay logic
 
-## Status
+## Running the project
 
-Personal game-development prototype. The repository documents an experimental implementation of a 3D chess experience and may not contain every rule and feature required for a complete production chess game.
+- Install **Unity 2020.3.17f1**.
+- Clone the repository and open the project root in Unity Hub.
+- Open the configured scene from the Unity Editor and run it in Play Mode.
+
+## Status and known limitations
+
+Personal game-development prototype. The repository documents an experimental implementation of a 3D chess experience and does not implement every rule required for a complete chess game. In the current code, the checkmate handler (`SetMate`) is still empty; therefore, this project should be presented as a chess mechanics prototype, not as a complete rules-compliant chess application.
