@@ -9,8 +9,8 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/chess-gameplay.gif" alt="Demonstração da movimentação das peças de Chess" width="46%">
-  <img src="docs/media/chess-board.png" alt="Tabuleiro 3D de Chess" width="46%">
+  <img src="docs/media/chess-gameplay.gif" alt="Demonstração da movimentação das peças de Chess" width="340">
+  <img src="docs/media/chess-board.png" alt="Tabuleiro 3D de Chess" width="340">
 </p>
 -->
 
