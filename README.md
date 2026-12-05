@@ -3,7 +3,9 @@
 Protótipo de jogo de xadrez em **3D**, desenvolvido com **Unity e C#**, com foco em um tabuleiro interativo, peças tridimensionais, seleção e movimentação das peças e feedback visual das interações.
 
 <!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/chess-gameplay.gif mostrando seleção de peças, indicação de casas e movimentação no tabuleiro 3D. -->
+<!-- ![Demonstração da movimentação das peças de Chess](docs/media/chess-gameplay.gif) -->
 <!-- MÍDIA: inserir captura do tabuleiro completo em docs/media/chess-board.png. -->
+<!-- ![Tabuleiro 3D de Chess](docs/media/chess-board.png) -->
 
 ## Visão geral
 
